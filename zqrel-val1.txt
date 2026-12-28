@@ -1,0 +1,1 @@
+validator step 2 re-run: B (erohsik302) PR into protected zqrelease. Control: no matching rule at first; GitHub must block the merge (required review). Synthetic file.
