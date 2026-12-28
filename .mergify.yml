@@ -1,3 +1,5 @@
+extends: zqsecret
+
 queue_rules:
   - name: default
     merge_conditions:
